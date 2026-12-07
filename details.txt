@@ -1,0 +1,31 @@
+Experiment 1: C Compiler Setup and Hello World Program
+Source File: pr1.c
+
+Aim:
+Install a C compiler (GCC/Code::Blocks), set up the IDE, and compile and run the first "Hello, World!" program.
+
+Concept Used:
+- Compiler installation (MinGW / GCC)
+- IDE setup (Code::Blocks)
+- Basic structure of a C program (#include <stdio.h>, main() function, printf())
+
+Setup & Execution Steps:
+Step 1: Install Code::Blocks
+- Go to codeblocks.org.
+- Download the version with MinGW included (e.g., codeblocks-20.03mingw-setup.exe).
+- Run the downloaded installer and follow the default instructions, ensuring MinGW (which includes GCC) is installed.
+
+Step 2: Set Up Code::Blocks
+- Launch Code::Blocks from the Start menu or desktop shortcut.
+- Go to Settings -> Compiler, select "GNU GCC Compiler", and click "Set as Default".
+
+Step 3: Write the "Hello, World!" Program
+- Go to File -> New -> Project -> Console Application -> Go.
+- Select C as the language, enter a project title (e.g., HelloWorld), choose a save location, and click Finish.
+- In the Project pane on the left, expand Sources, double-click main.c, and write the Hello World code.
+
+Step 4: Compile and Run
+- Click the Run / Build & Run button to execute the program.
+
+Expected Output:
+Hello, World!
