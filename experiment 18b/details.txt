@@ -1,0 +1,18 @@
+Experiment 18b: Sum of Even Numbers up to N
+Source File: pr18b.c
+
+Aim:
+Write a C program to calculate the sum of all even numbers from 2 up to N using a for loop.
+
+Concepts Used:
+- for loop with step increment (i += 2)
+- Compound addition (+=)
+
+Program Working:
+Reads upper bound n from the user. Starts i at 2 and increments by 2 while i <= n, adding each even value to sum, then prints the result.
+
+Sample Input:
+10
+
+Sample Output:
+Sum of even numbers = 30

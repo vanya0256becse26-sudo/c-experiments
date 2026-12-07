@@ -1,0 +1,22 @@
+Experiment 10: Student Grading System (if-else Ladder & switch-case)
+Source File: pr10.c
+
+Aim:
+Write a C program to validate student marks (0-100), assign a letter grade using an if-else if-else ladder, and display a remark using switch-case.
+
+Concepts Used:
+- Input validation with logical OR (||) and early return
+- if-else if-else ladder
+- switch-case statement with break
+
+Program Working:
+- If marks < 0 or marks > 100, prints "Invalid marks" and exits.
+- Grade mapping: >=90 -> A, >=80 -> B, >=70 -> C, >=60 -> D, otherwise -> F.
+- Prints the grade and matches it in switch-case: A (Excellent), B (Very Good), C (Good), D (Pass), F (Fail).
+
+Sample Input:
+85
+
+Sample Output:
+Grade: B
+Very Good

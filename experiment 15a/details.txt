@@ -1,0 +1,19 @@
+Experiment 15a: Check Vowel or Consonant Using switch-case
+Source File: pr15a.c
+
+Aim:
+Write a C program to check whether an entered character is a vowel, a consonant, or not an alphabet using switch-case.
+
+Concepts Used:
+- char input with leading space in scanf(" %c", &ch) to skip whitespace
+- switch-case fall-through for lowercase and uppercase vowels
+- default branch with ASCII range check ('a'-'z', 'A'-'Z')
+
+Program Working:
+Matches ch against all 10 vowel cases ('a','e','i','o','u','A','E','I','O','U'). If none match, the default branch checks whether ch is an English letter (prints "Consonant") or not (prints "Not an alphabet").
+
+Sample Input:
+e
+
+Sample Output:
+Vowel

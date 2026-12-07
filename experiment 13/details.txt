@@ -1,0 +1,20 @@
+Experiment 13: Count Digits and Reverse a Number
+Source File: pr13.c
+
+Aim:
+Write a C program to count the number of digits in an integer and find its reverse using a while loop.
+
+Concepts Used:
+- while loop
+- Digit extraction with % 10 and / 10
+- Edge-case handling for input 0 (count = 1)
+
+Program Working:
+Copies input n to temp. If temp == 0, sets count to 1. Otherwise loops while temp != 0, appending each extracted digit to reverse (reverse * 10 + digit) and incrementing count. Finally prints both the digit count and the reversed number.
+
+Sample Input:
+1234
+
+Sample Output:
+Number of digits = 4
+Reverse = 4321

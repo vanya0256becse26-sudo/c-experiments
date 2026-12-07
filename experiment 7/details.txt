@@ -1,0 +1,46 @@
+Experiment 7: Operators in C
+Source File: pr7.c
+
+Aim:
+Write a C program to demonstrate arithmetic, relational, logical, assignment, increment/decrement, and bitwise operators.
+
+Concepts Used:
+- Arithmetic operators (+, -, *, /, %)
+- Relational operators (>, <, ==)
+- Logical operators (&&, ||, !)
+- Compound assignment (+=)
+- Unary increment/decrement (++, --)
+- Bitwise operators (&, |, ^)
+
+Program Working:
+Starts with a = 10 and b = 5. Prints arithmetic, relational, and logical results. Then adds 5 to a (making a = 15), increments and decrements a (returning to 15), and performs bitwise AND, OR, and XOR between a (15) and b (5).
+
+Expected Output:
+Arithmetic Operators:
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Modulus = 0
+
+Relational Operators:
+a > b = 1
+a < b = 0
+a == b = 0
+
+Logical Operators:
+AND = 1
+OR = 1
+NOT = 1
+
+Assignment Operator:
+a = 15
+
+Increment/Decrement:
+Increment = 16
+Decrement = 15
+
+Bitwise Operators:
+AND = 5
+OR = 15
+XOR = 10

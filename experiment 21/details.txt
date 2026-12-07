@@ -1,0 +1,24 @@
+Experiment 21: Storage Classes in C (auto, static, register, extern)
+Source File: pr21.c
+
+Aim:
+Write a C program to demonstrate the four storage classes in C: auto, static, register, and extern.
+
+Concepts Used:
+- auto: default local variable lifetime (re-initialized on each function call)
+- static: local scope with persistent value across function calls
+- register: hints compiler to store variable in CPU register
+- extern / global: global variable shared across scopes
+
+Program Working:
+Declares global = 100 outside main() and references it with extern int global; in main(). Calls display() twice: a and c stay 10 and 20 on both calls, while static int b increments from 1 on the first call to 2 on the second call.
+
+Expected Output:
+Auto = 10
+Static = 1
+Register = 20
+Global/Extern = 100
+Auto = 10
+Static = 2
+Register = 20
+Global/Extern = 100

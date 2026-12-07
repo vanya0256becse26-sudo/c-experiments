@@ -1,0 +1,19 @@
+Experiment 12: Armstrong Number Check (3-Digit)
+Source File: pr12.c
+
+Aim:
+Write a C program to check whether a given integer is an Armstrong number (sum of cubes of its digits equals the number itself).
+
+Concepts Used:
+- while loop
+- Modulus (%) and integer division (/) for digit extraction
+- Conditional comparison (if-else)
+
+Program Working:
+Saves the input n into original. Repeatedly extracts the last digit (n % 10), adds digit^3 to sum, and removes the last digit (n / 10). If sum == original, prints "Armstrong Number"; otherwise prints "Not an Armstrong Number".
+
+Sample Input:
+153
+
+Sample Output:
+Armstrong Number

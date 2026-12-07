@@ -1,0 +1,23 @@
+Experiment 8: Ternary Operator and Explicit Type Casting
+Source File: pr8.c
+
+Aim:
+Write a C program to find the maximum of three numbers using the ternary (conditional) operator and demonstrate explicit type casting.
+
+Concepts Used:
+- Nested conditional (ternary) operator (?:)
+- Explicit type casting: (int)float and (int)char
+- ASCII value representation of characters
+
+Program Working:
+Reads three integers from the user and finds the largest using nested ternary expressions. Then casts float x = 10.75 to int (truncating to 10) and casts char ch = 'A' to int (ASCII 65).
+
+Sample Input:
+12 45 27
+
+Sample Output:
+Maximum number = 45
+Float value = 10.750000
+Integer value after casting = 10
+Character = A
+ASCII value = 65

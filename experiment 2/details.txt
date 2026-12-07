@@ -1,0 +1,16 @@
+Experiment 2: Single-Line and Multi-Line Comments in C
+Source File: pr2.c
+
+Aim:
+Write a C program to demonstrate the use of single-line and multi-line comments and display a simple message.
+
+Concepts Used:
+- Single-line comments (// ...)
+- Multi-line block comments (/* ... */)
+- Standard output with printf()
+
+Program Working:
+The compiler ignores both the single-line comment and the multi-line comment block inside main(), and only executes printf("Hello, C!"); before returning 0.
+
+Expected Output:
+Hello, C!

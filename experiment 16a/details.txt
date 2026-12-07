@@ -1,0 +1,20 @@
+Experiment 16a: Right-Angled Triangle Star Pattern
+Source File: pr16a.c
+
+Aim:
+Write a C program to print a right-angled triangle star pattern of 6 rows using nested for loops.
+
+Concepts Used:
+- Nested for loops
+- Row-column pattern printing
+
+Program Working:
+The outer loop runs i from 1 to 6 (rows). For each row i, the inner loop runs j from 1 to i and prints "* ", followed by a newline.
+
+Expected Output:
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+* * * * * * 

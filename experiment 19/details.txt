@@ -1,0 +1,20 @@
+Experiment 19: Prime Numbers in a Given Range Using Function
+Source File: pr19.c
+
+Aim:
+Write a C program to print all prime numbers between a user-specified starting and ending number using a helper function.
+
+Concepts Used:
+- User-defined function isPrime(int n)
+- Trial division up to sqrt(n) via condition i <= n / i
+- for loop over range [start, end]
+
+Program Working:
+isPrime(n) returns 0 if n <= 1 or divisible by any i from 2 up to n / i; otherwise returns 1. main() reads start and end, iterates from start to end, and prints every number for which isPrime(i) is non-zero.
+
+Sample Input:
+1 20
+
+Sample Output:
+Prime numbers are:
+2 3 5 7 11 13 17 19 

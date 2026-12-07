@@ -1,0 +1,19 @@
+Experiment 14: Fibonacci Series Using while Loop
+Source File: pr14.c
+
+Aim:
+Write a C program to generate and print the Fibonacci series up to N terms using a while loop.
+
+Concepts Used:
+- while loop
+- Iterative state update using variables a, b, and c
+
+Program Working:
+Reads the number of terms n. Initializes a = 0 and b = 1. In each iteration (from i = 1 to n), prints a, computes next term c = a + b, shifts a = b and b = c, and increments i.
+
+Sample Input:
+6
+
+Sample Output:
+Fibonacci Series:
+0 1 1 2 3 5

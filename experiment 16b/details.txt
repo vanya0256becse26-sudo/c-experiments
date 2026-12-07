@@ -1,0 +1,20 @@
+Experiment 16b: Inverted Right-Angled Triangle Star Pattern
+Source File: pr16b.c
+
+Aim:
+Write a C program to print an inverted right-angled triangle star pattern of 6 rows using nested for loops.
+
+Concepts Used:
+- Nested for loops
+- Decrementing outer loop (i--)
+
+Program Working:
+The outer loop runs i from 6 down to 1. For each row i, the inner loop prints i stars separated by spaces, followed by a newline.
+
+Expected Output:
+* * * * * * 
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 

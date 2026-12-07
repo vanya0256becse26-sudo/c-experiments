@@ -1,0 +1,21 @@
+Experiment 20c: Swap Two Numbers Using Pointers (Call by Reference)
+Source File: pr20c.c
+
+Aim:
+Write a C program to swap the values of two integers using pointers and a user-defined function.
+
+Concepts Used:
+- Pointers (int *a, int *b) and dereferencing (*a, *b)
+- Address-of operator (&a, &b)
+- Call by reference
+
+Program Working:
+main() reads two integers a and b and passes their addresses (&a, &b) to swap(). swap() exchanges the values stored at those memory addresses using a temporary variable temp, and main() prints the swapped values.
+
+Sample Input:
+10 25
+
+Sample Output:
+After swapping:
+A = 25
+B = 10

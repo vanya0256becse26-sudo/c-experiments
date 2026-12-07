@@ -1,0 +1,17 @@
+Experiment 3: Preprocessor Macros (#define)
+Source File: pr3.c
+
+Aim:
+Write a C program to demonstrate object-like and function-like macros using the #define preprocessor directive.
+
+Concepts Used:
+- Preprocessor directive #define
+- Symbolic constant macro (PI = 3.14159)
+- Parameterized / function-like macro (SQUARE(x))
+
+Program Working:
+Before compilation, the preprocessor replaces PI with 3.14159 and SQUARE(num) with ((num) * (num)). With num = 5, it prints the value of PI and the square of 5.
+
+Expected Output:
+Value of PI = 3.141590
+Square of 5 = 25

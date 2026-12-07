@@ -1,0 +1,19 @@
+Experiment 20a: Factorial of a Number Using Function
+Source File: pr20a.c
+
+Aim:
+Write a C program to compute the factorial of a non-negative integer using a user-defined function.
+
+Concepts Used:
+- User-defined function factorial(int n)
+- Call by value and return value
+- Negative input validation
+
+Program Working:
+main() reads integer n. If n < 0, it prints "Factorial not defined". Otherwise it calls factorial(n), which multiplies numbers from 1 to n in a for loop and returns the product.
+
+Sample Input:
+5
+
+Sample Output:
+Factorial = 120

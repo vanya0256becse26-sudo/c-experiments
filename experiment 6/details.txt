@@ -1,0 +1,30 @@
+Experiment 6: Basic Data Types, sizeof Operator, and Arithmetic
+Source File: pr6.c
+
+Aim:
+Write a C program to demonstrate primitive data types (int, float, char, double), display their memory sizes using sizeof, and perform basic arithmetic operations.
+
+Concepts Used:
+- Primitive data types: int, float, char, double
+- sizeof operator with %zu format specifier
+- Basic arithmetic operators (+, -, *)
+
+Program Working:
+Declares and prints sample values of int, float, char, and double, prints the byte size of each type on the host system, and computes a + 5, a - 5, and a * 5 for a = 10.
+
+Sample Output (typical 64-bit system):
+Integer = 10
+Float = 20.500000
+Character = A
+Double = 30.123450
+
+Sizes of Data Types:
+Size of int = 4 bytes
+Size of float = 4 bytes
+Size of char = 1 byte
+Size of double = 8 bytes
+
+Arithmetic Operations:
+Addition = 15
+Subtraction = 5
+Multiplication = 50

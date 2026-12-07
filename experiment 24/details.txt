@@ -1,0 +1,24 @@
+Experiment 24: Matrix Multiplication Using 2D Arrays
+Source File: pr24.c
+
+Aim:
+Write a C program to multiply two matrices of sizes r1 x c1 and r2 x c2 after verifying dimension compatibility.
+
+Concepts Used:
+- 2D arrays (a[10][10], b[10][10], c[10][10])
+- Matrix multiplication compatibility check (c1 == r2)
+- Triple nested for loops (i, j, k) for dot-product accumulation
+
+Program Working:
+Reads (r1, c1) and (r2, c2). If c1 != r2, prints "Matrix multiplication not possible!" and exits. Otherwise reads both matrices, computes c[i][j] = sum over k of a[i][k] * b[k][j], and prints the r1 x c2 resultant matrix.
+
+Sample Input:
+First matrix dimensions: 2 2
+Second matrix dimensions: 2 2
+First matrix: 1 2 3 4
+Second matrix: 5 6 7 8
+
+Sample Output:
+Resultant Matrix:
+19 22 
+43 50 

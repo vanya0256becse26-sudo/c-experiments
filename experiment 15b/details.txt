@@ -1,0 +1,18 @@
+Experiment 15b: Check Positive, Negative, or Zero Using switch-case
+Source File: pr15b.c
+
+Aim:
+Write a C program to check whether an integer is positive, negative, or zero using a switch-case statement.
+
+Concepts Used:
+- Ternary expression inside switch(...) to map sign to 1, -1, or 0
+- switch-case with break statements
+
+Program Working:
+Reads integer n and evaluates (n > 0 ? 1 : (n < 0 ? -1 : 0)). Case 1 prints "Positive Number", case -1 prints "Negative Number", and case 0 prints "Zero".
+
+Sample Input:
+-7
+
+Sample Output:
+Negative Number

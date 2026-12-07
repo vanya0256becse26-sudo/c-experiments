@@ -1,0 +1,27 @@
+Experiment 4: Reading and Displaying Student Details
+Source File: pr4.c
+
+Aim:
+Write a C program to read a student's name, age, and marks in three subjects from the user and display them in formatted form.
+
+Concepts Used:
+- Character array (string) char name[50]
+- Integer (int) and floating-point (float) variables
+- Standard input with scanf() using %49s, %d, and %f
+- Formatted output using %.2f
+
+Program Working:
+The program prompts the user for their name (single word up to 49 characters), age, and three subject marks, then prints all values under a Student Details header with marks rounded to 2 decimal places.
+
+Sample Input:
+Name: Rahul
+Age: 19
+Marks: 85.5 90 78.25
+
+Sample Output:
+----- Student Details -----
+Name: Rahul
+Age: 19
+Marks 1: 85.50
+Marks 2: 90.00
+Marks 3: 78.25

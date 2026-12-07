@@ -1,0 +1,19 @@
+Experiment 5: Variables and Constants in C
+Source File: pr5.c
+
+Aim:
+Write a C program to declare, initialize, and print variables of different types along with a const constant.
+
+Concepts Used:
+- Variables: int, float, char
+- Read-only constant using the const keyword (const float PI)
+- Format specifiers: %d, %.2f, %c
+
+Program Working:
+Initializes age (18), marks (85.5), grade ('A'), and a constant PI (3.14), then displays each value on a new line.
+
+Expected Output:
+Age = 18
+Marks = 85.50
+Grade = A
+PI = 3.14

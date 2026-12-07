@@ -1,0 +1,21 @@
+Experiment 23: Find Duplicate Elements in an Array
+Source File: pr23.c
+
+Aim:
+Write a C program to find and display duplicate elements in a 1D integer array.
+
+Concepts Used:
+- 1D integer array a[100]
+- Nested for loops for pairwise comparison (j = i + 1)
+- Flag variable (found) and break statement
+
+Program Working:
+Reads array size n and n elements into a[]. For each index i, checks subsequent indices j > i. When a[i] == a[j], prints a[i], sets found = 1, and breaks the inner loop. If no duplicates are found, prints "No duplicates found".
+
+Sample Input:
+Size: 6
+Elements: 4 2 7 2 9 4
+
+Sample Output:
+Duplicate elements are:
+4 2 

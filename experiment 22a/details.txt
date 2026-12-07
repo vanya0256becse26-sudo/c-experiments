@@ -1,0 +1,24 @@
+Experiment 22a: Student Marks Analysis Using 1D Array
+Source File: pr22a.c
+
+Aim:
+Write a C program to store marks of N students in a 1D array and calculate total, average, highest, and lowest marks.
+
+Concepts Used:
+- 1D integer array marks[100]
+- Bounds check (n <= 0 || n > 100)
+- Linear traversal for sum, maximum, and minimum
+- Explicit float cast (float)total / n for accurate average
+
+Program Working:
+Reads student count n (1 to 100) and each student's marks while accumulating total. Initializes highest and lowest to marks[0], scans the remaining elements to update both, computes average, and prints all four statistics.
+
+Sample Input:
+Number of students: 4
+Marks: 75 88 62 91
+
+Sample Output:
+Total = 316
+Average = 79.00
+Highest = 91
+Lowest = 62

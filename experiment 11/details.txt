@@ -1,0 +1,19 @@
+Experiment 11: Sum of First N Natural Numbers Using while Loop
+Source File: pr11.c
+
+Aim:
+Write a C program to calculate the sum of natural numbers from 1 to N using a while loop.
+
+Concepts Used:
+- while loop
+- Loop counter initialization and increment (i++)
+- Accumulator variable (sum)
+
+Program Working:
+Reads an integer n from the user. Starting with i = 1 and sum = 0, the while loop adds i to sum and increments i until i > n, then prints the total sum.
+
+Sample Input:
+5
+
+Sample Output:
+Sum = 15

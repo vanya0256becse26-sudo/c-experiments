@@ -1,0 +1,22 @@
+Experiment 22b: Matrix Addition Using 2D Arrays
+Source File: pr22b.c
+
+Aim:
+Write a C program to read two r x c matrices and compute their sum using 2D arrays.
+
+Concepts Used:
+- 2D integer arrays (a[10][10], b[10][10], sum[10][10])
+- Nested for loops for row-column traversal
+
+Program Working:
+Reads dimensions r and c (up to 10x10), reads elements of matrix a and matrix b, computes sum[i][j] = a[i][j] + b[i][j] for each position, and prints the resulting matrix.
+
+Sample Input:
+Rows and columns: 2 2
+Matrix 1: 1 2 3 4
+Matrix 2: 5 6 7 8
+
+Sample Output:
+Sum of matrices:
+6 8 
+10 12 

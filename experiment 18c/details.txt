@@ -1,0 +1,23 @@
+Experiment 18c: Jump Statements (break, continue, goto)
+Source File: pr18c.c
+
+Aim:
+Write a C program to demonstrate the behavior of break, continue, and goto jump statements.
+
+Concepts Used:
+- break statement (terminates loop early)
+- continue statement (skips current iteration)
+- goto statement with a label (start:)
+
+Program Working:
+1. First loop runs 1..10 and executes break when i == 6, printing 1 2 3 4 5.
+2. Second loop runs 1..10 and executes continue when i == 5, printing 1 2 3 4 6 7 8 9 10.
+3. Third section uses goto start; while i <= 5 to print 1 2 3 4 5.
+
+Expected Output:
+Using break:
+1 2 3 4 5 
+Using continue:
+1 2 3 4 6 7 8 9 10 
+Using goto:
+1 2 3 4 5 

@@ -1,0 +1,18 @@
+Experiment 20b: Prime Number Check Using Function
+Source File: pr20b.c
+
+Aim:
+Write a C program to check whether a given integer is prime using a user-defined function.
+
+Concepts Used:
+- User-defined function prime(int n)
+- Trial division up to sqrt(n) via i <= n / i
+
+Program Working:
+prime(n) returns 0 for numbers <= 1 or numbers divisible by any integer i in [2, n / i], and returns 1 otherwise. main() reads n and prints "Prime Number" or "Not a Prime Number".
+
+Sample Input:
+17
+
+Sample Output:
+Prime Number
