@@ -40,6 +40,11 @@ A structured collection of 25 C programming lab experiments (32 programs includi
 | `experiment 23` | `pr23.c` | Find Duplicate Elements in an Array |
 | `experiment 24` | `pr24.c` | Matrix Multiplication (2D Arrays) |
 | `experiment 25` | `pr25.c` | Transpose of a Matrix |
+| `experiment 26` | `pr26.c` |Structure for Student Details (Array of Structures) |
+| `experiment 27` | `pr27.c` | Add Two Distances in Inch & Feet Using Structures |
+| `experiment 28` | `pr28.c` | Add Two Complex Numbers Using Structures |
+| `experiment 29` | `pr29.c` | Store Information of Five Employees (Array of Structure & Array within Structure) |
+| `experiment 30` | `pr30.c` | Menu Driven Program for String Functions (`strlen`, `strcat`, `strcpy`, `strcmp`, `strrev`) |
 
 ## How to Compile and Run
 
