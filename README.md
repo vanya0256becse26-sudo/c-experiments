@@ -1,4 +1,4 @@
-# C Programming Practicals (Experiments 1 – 25)
+# C Programming Practicals (Experiments 1 – 30)
 
 A structured collection of 25 C programming lab experiments (32 programs including multi-part exercises). Each folder contains exactly two files:
 - The C source code file (`pr*.c`)
